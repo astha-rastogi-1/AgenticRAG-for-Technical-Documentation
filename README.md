@@ -5,6 +5,3 @@ This is an agentic RAG system for technical documentation QA. It uses a multi-ag
 
 *Why Technical Documentation?*
 These docs have code snippets, API refernces, tables, conceptual explanations, etc. and so exercise every part of the retrieval pipeline.
-
-
-# AgenticRAG-for-Technical-Documentation
